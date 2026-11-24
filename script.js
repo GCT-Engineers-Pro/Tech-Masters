@@ -213,7 +213,7 @@ var DATA = {
         ["Body Area Network - Semester Question Paper", ""],
         ["Microcontroller and IoT Architecture - Semester Question Paper", ""],
         ["Transmission Lines and RF Signal - Semester Question Paper", ""],
-        ["VLSI and Chip Designing - Semester Question Paper", ""],
+        ["VLSI and Chip Designing - Semester Question Paper", "https://drive.google.com/file/d/17hVoj6QDBeDOO1mCm5d--Va1qx_gz_4v/view?usp=sharing"],
         ["Wireless Sensors and Network Design - Semester Question Paper", ""],
         ["Satellite Communication - Semester Question Paper", ""]
       ] },
