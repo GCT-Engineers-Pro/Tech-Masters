@@ -215,7 +215,7 @@ var DATA = {
         ["Transmission Lines and RF Signal - Semester Question Paper", ""],
         ["VLSI and Chip Designing - Semester Question Paper", "https://drive.google.com/file/d/17hVoj6QDBeDOO1mCm5d--Va1qx_gz_4v/view?usp=sharing"],
         ["Wireless Sensors and Network Design - Semester Question Paper", ""],
-        ["Satellite Communication - Semester Question Paper", ""]
+        ["Satellite Communication - Semester Question Paper", ""],
         ["Semester Examination Timetable - NOV/DEC 2026 ", "https://drive.google.com/file/d/1SfuWatPIL0xAE39CbpR89mm4dRsKkeYo/view?usp=sharing"]
       ] },
       { name: "Question Bank", text: "Questions Bank for CAT Test", files: [
