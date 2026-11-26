@@ -210,12 +210,13 @@ var DATA = {
         ["Medical Imaging Systems - CAT 2 Honour Question Paper", "https://drive.google.com/file/d/1iquQQx6GDiQHPspsvZfgANlvEzqRkWrG/view?usp=sharing"]
       ] },
       { name: "Semester Questions", text: "End semester question papers", files: [
-        ["Body Area Network - Semester Question Paper", ""],
+        ["Body Area Network - Semester Question Paper", "https://drive.google.com/file/d/1gT-cU1K1A_yXYE6pSjmcWr-peCvtPerx/view?usp=sharing"],
         ["Microcontroller and IoT Architecture - Semester Question Paper", ""],
         ["Transmission Lines and RF Signal - Semester Question Paper", ""],
         ["VLSI and Chip Designing - Semester Question Paper", "https://drive.google.com/file/d/17hVoj6QDBeDOO1mCm5d--Va1qx_gz_4v/view?usp=sharing"],
         ["Wireless Sensors and Network Design - Semester Question Paper", ""],
         ["Satellite Communication - Semester Question Paper", ""]
+        ["Semester Examination Timetable - NOV/DEC 2026 ", "https://drive.google.com/file/d/1SfuWatPIL0xAE39CbpR89mm4dRsKkeYo/view?usp=sharing"]
       ] },
       { name: "Question Bank", text: "Questions Bank for CAT Test", files: [
         ["Body Area Network - Question Bank", "https://drive.google.com/file/d/1QcpmtjEGRJ8SrF2DRvcaEtvkTNjvpriR/view?usp=sharing"],
