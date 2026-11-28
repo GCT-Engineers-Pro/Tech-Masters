@@ -185,6 +185,8 @@ var DATA = {
   5: [
       { name: "Study Materials", text: "Notes and reference material", files: [
         ["Body Area Network - Notes", "https://drive.google.com/file/d/1JUS30TdT_2O4EZ_gC3-V0ElOeM3mvfFq/view?usp=sharing"],
+        ["Microcontroller and IoT Architevcture 2 Marks - All units 2 Marks", "https://drive.google.com/file/d/19BGEFwyhjsw3CR7acVTS02qRGblIu0Eu/view?usp=sharing"],
+        ["Internet of Things - Notes", "https://drive.google.com/file/d/1QG1Ei8tXRxhqBklE7cbkR2wmqqDuyzkh/view?usp=sharing"],
         ["Wireless Sensors and Network Design - Notes", "https://drive.google.com/file/d/1_PMncgu99bl9y23haYYxmTYHIIy9lmBu/view?usp=sharing"],
         ["Remote Sensing - Notes", "https://drive.google.com/file/d/1ArsWaxSIn-j9QWLri4JO-Ru6fPGO1KAw/view?usp=sharing"],
         ["Medical Imaging System - Notes", "https://drive.google.com/file/d/1Xh-84QGJIyYfboa3BnyGEV2V-D8mjxTH/view?usp=sharing"]
