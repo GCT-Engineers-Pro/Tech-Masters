@@ -94,7 +94,7 @@ var DATA = {
         ["Circuit Analysis - Notes", "https://drive.google.com/file/d/1sNpOm_6hO7tRR0jc6U_AIrb5vZHR-zQi/view?usp=sharing"],
         ["Electronics Devices and Circuits - Notes", "https://drive.google.com/file/d/1XrfJCjsUDwOUSgHX7iuSimbOaU75m7iJ/view?usp=sharing"],
         ["Random Processing and Linear Algebra - Notes", "https://drive.google.com/file/d/1COKvwPgeTXJetssjCYrD1AqS4gnMVQ8R/view?usp=sharing"],
-        ["Problem Solving and Python Programming - Notes", "https://drive.google.com/file/d/1o8DPqsh-Fe1kd9TNtTPX0GXJo_ipplaH/view?usp=sharing"],
+        ["Problem Solving and Python Programming - Notes", "https://drive.google.com/file/d/1eEAoBsvRr0lhVaUGYi03P3yVklQ9gxn-/view?usp=sharing"],
         ["Disasater and Risk Reduction Management (Madatory course sem N/A)", "https://drive.google.com/file/d/15arF9R0zfN7DikVzxE87duXAp4TF7NU0/view?usp=sharing"]
       ] },
       { name: "CAT 1 Questions", text: "Continuous assessment test 1", files: [
@@ -216,8 +216,8 @@ var DATA = {
         ["Microcontroller and IoT Architecture - Semester Question Paper", "https://drive.google.com/file/d/1WVeaDu9MW_OiCIFziOcbyZACv9c32a3U/view?usp=sharing"],
         ["Transmission Lines and RF Signal - Semester Question Paper", "https://drive.google.com/file/d/1VNDDExr7h3iKbkirZPnOVWSmA3fVj5rq/view?usp=sharing"],
         ["VLSI and Chip Designing - Semester Question Paper", "https://drive.google.com/file/d/17hVoj6QDBeDOO1mCm5d--Va1qx_gz_4v/view?usp=sharing"],
-        ["Wireless Sensors and Network Design - Semester Question Paper", ""],
-        ["Satellite Communication - Semester Question Paper", ""],
+        ["Wireless Sensors and Network Design - Semester Question Paper", "https://drive.google.com/file/d/1qkW3mEGPfMbaVnOfVFNhlV3KIytHDNqk/view?usp=sharing"],
+        ["Satellite Communication - Semester Question Paper", "https://drive.google.com/file/d/1s95wXLUA1b-vY87SoTs0tAxRU3mMNJZ-/view?usp=sharing"],
         ["Semester Examination Timetable - NOV/DEC 2026 ", "https://drive.google.com/file/d/1SfuWatPIL0xAE39CbpR89mm4dRsKkeYo/view?usp=sharing"]
       ] },
       { name: "Question Bank", text: "Questions Bank for CAT Test", files: [
