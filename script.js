@@ -218,6 +218,8 @@ var DATA = {
         ["VLSI and Chip Designing - Semester Question Paper", "https://drive.google.com/file/d/17hVoj6QDBeDOO1mCm5d--Va1qx_gz_4v/view?usp=sharing"],
         ["Wireless Sensors and Network Design - Semester Question Paper", "https://drive.google.com/file/d/1qkW3mEGPfMbaVnOfVFNhlV3KIytHDNqk/view?usp=sharing"],
         ["Satellite Communication - Semester Question Paper", "https://drive.google.com/file/d/1s95wXLUA1b-vY87SoTs0tAxRU3mMNJZ-/view?usp=sharing"],
+        ["Remote Sensing - Semester Question Paper", "https://drive.google.com/file/d/15qFQ205EOlz1EoHC-W1P-bDNyG9r86dG/view?usp=sharing"],
+        ["Medical Imaging Systems - Semester Question Paper", "https://drive.google.com/file/d/1huzCxoN2hMQmgeqnS3598KCUe6a3O54x/view?usp=sharing"],
         ["Semester Examination Timetable - NOV/DEC 2026 ", "https://drive.google.com/file/d/1SfuWatPIL0xAE39CbpR89mm4dRsKkeYo/view?usp=sharing"]
       ] },
       { name: "Question Bank", text: "Questions Bank for CAT Test", files: [
@@ -227,8 +229,9 @@ var DATA = {
         ["VLSI and Chip Designing - Question Bank", "https://drive.google.com/file/d/1vIsQ67TpqsNJsD5pvaUF9kPTfxqevQfs/view?usp=sharing"],
         ["Wireless Sensors and Network Design - Question Bank", "https://drive.google.com/file/d/1ERzxX6yzZDu1IIUgn038iWilBo5Xw5iZ/view?usp=sharing"],
         ["Satellite Communication - Question Bank", "https://drive.google.com/file/d/1hqc3EyIBFKv9Gh2Exz1Ywv7nS3JW5hDc/view?usp=sharing"],
-        ["Remote Sensing - Question Bank", "https://drive.google.com/file/d/1q3YcwS0GmoH-JIB6p05LlxPjkzV4uSuw/view?usp=sharing"],
-        ["Medical Imaging Systems - Question Bank", "https://drive.google.com/file/d/1UzzpXIUEaGn4qcI-mwL90bK_NUNhzo9I/view?usp=sharing"]
+        ["Remote Sensing - Honour Question Bank", "https://drive.google.com/file/d/1q3YcwS0GmoH-JIB6p05LlxPjkzV4uSuw/view?usp=sharing"],
+        ["Medical Imaging Systems - Honour Question Bank", "https://drive.google.com/file/d/1UzzpXIUEaGn4qcI-mwL90bK_NUNhzo9I/view?usp=sharing"],
+        ["Introduction to AI - Minor Question Bank", "https://drive.google.com/file/d/10cJiVG3OSQa9p6pI3ijNrRgE-XYtE4Ku/view?usp=sharing"]
       ] },
       { name: "Lab Manuals", text: "Lab procedures and records", files: [
         ["Microcontroller and IoT Architecture Lab", "https://drive.google.com/file/d/1SDom7gLLB9qPvnT8-fxGH6dAKWKicssP/view?usp=sharing"],
